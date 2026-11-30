@@ -10,7 +10,7 @@ Versionen und changelogs hier:
 
 17.11.2026: 0.66NEW - Verbesserungen Text / Umlaute, weitere Mods übersetzt
 
-01.12.2026: 0.67NEWFOMOD - Verbesserungen Text, Absätze, xml-scripts, weitere Mods, jetzt mit FOMOD Installer
+01.12.2026: 0.67NEWFOMOD - Verbesserungen Text, Absätze, xml-scripts, weitere Mods, jetzt mit FOMOD Installer (Schriftgröße Option)
 
 Stalker G.A.M.M.A. und diverse Mods, darunter...
 
